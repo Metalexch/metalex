@@ -76,526 +76,680 @@ td {
         <div class="row">
             <div class="col-xs-0 col-sm-0 col-md-2 col-lg-3 col-xl-3"></div>
             <div class="col-xs-12 col-sm-12 col-md-8 col-lg-6 col-xl-6 text-center">
-                <p>Prices of Metals, by date</p>
-            </div>
-            <div class="col-xs-0 col-sm-0 col-md-2 col-lg-3 col-xl-3"></div>
-        </div>
-        <div class="row">
-            <div class="col-xs-0 col-sm-0 col-md-2 col-lg-3 col-xl-3"></div>
-            <div class="col-xs-12 col-sm-12 col-md-8 col-lg-6 col-xl-6 text-center">
-           <h1>London Metal Exchange</h1>
-<a href="https://www.lme.com/metals">Metals | London Metal Exchange </a>
-<p>Prices correct as of 17/12/2026</p>
-<p>Prices are per tonne</p>
-<p>Graph figures are in USD($)</p>
-<p>1 Tonne is given as 1000kg</p>
-<h2>Aluminium (Al)</h2>
-<canvas id="almyChart" style="width:100%;max-width:600px"></canvas>
-<table id="al">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>JPY (¥)</th>
-      <th>Rate (¥)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$2,770.00</td>
-      <td>£2,159.84</td>
-      <td>1.2825</td>
-      <td>¥448,851</td>
-      <td>162.04</td>
-      <td>€2,580.59</td>
-      <td>1.0734</td>
-    </tr>
-    <tr>
-      <td>16/12/2026</td>
-      <td>$2,925.00</td>
-      <td>£2,291.96</td>
-      <td>1.2762</td>
-      <td>¥473,850</td>
-      <td>162.00</td>
-      <td>€2,731.86</td>
-      <td>1.0707</td>
-    </tr><tr>
-      <td>17/12/2026</td>
-      <td>$2,872.50</td>
-      <td>£2,249.59</td>
-      <td>1.2769</td>
-      <td>¥462,805</td>
-      <td>161.11</td>
-      <td>€2,679.82</td>
-      <td>1.0719</td>
-    </tr>
-  </tbody>
-</table>
-<h2>Copper (Cu)</h2>
-<canvas id="cumyChart" style="width:100%;max-width:600px"></canvas>
-<table id="cu">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>JPY (¥)</th>
-      <th>Rate (¥)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$11,510.50</td>
-      <td>£8,975.05</td>
-      <td>1.2825</td>
-      <td>¥1,865,161</td>
-      <td>162.04</td>
-      <td>€10,723.40</td>
-      <td>1.0734</td>
-    </tr>
-    <tr>
-      <td>16/12/2026</td>
-      <td>$11,637.00</td>
-      <td>£9,118.48</td>
-      <td>1.2762</td>
-      <td>¥1,885,194</td>
-      <td>162.00</td>
-      <td>€10,868.59</td>
-      <td>1.0707</td>
-    </tr><tr>
-      <td>17/12/2026</td>
-      <td>$11,892.50</td>
-      <td>£9,313.57</td>
-      <td>1.2769</td>
-      <td>¥1,916,001</td>
-      <td>161.11</td>
-      <td>€11,094.78</td>
-      <td>1.0719</td>
-    </tr>
-  </tbody>
-</table>
-<h2>Zinc (Zn)</h2>
-<canvas id="znmyChart" style="width:100%;max-width:600px"></canvas>
-<table id="zn">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>JPY (¥)</th>
-      <th>Rate (¥)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$3,401.00</td>
-      <td>£2,651.85</td>
-      <td>1.2825</td>
-      <td>¥551,098</td>
-      <td>162.04</td>
-      <td>€3,168.44</td>
-      <td>1.0734</td>
-    </tr>
-    <tr>
-      <td>16/12/2026</td>
-      <td>$3431.00</td>
-      <td>£2,688.45</td>
-      <td>1.2762</td>
-      <td>¥555,822</td>
-      <td>162.00</td>
-      <td>€3,204.45</td>
-      <td>1.0707</td>
-    </tr><tr>
-      <td>17/12/2026</td>
-      <td>$3545.00</td>
-      <td>£2,776.25</td>
-      <td>1.2769</td>
-      <td>¥571,135</td>
-      <td>161.11</td>
-      <td>€3,307.21</td>
-      <td>1.0719</td>
+  <h1>London Metal Exchange</h1>
+  <a href="https://www.lme.com/metals">Metals | London Metal Exchange </a>
+  <p>Prices correct as of 17/12/2026</p>
+  <p>Prices are per tonne</p>
+  <p>Graph figures are in USD($)</p>
+  <p>1 Tonne is given as 1000kg</p>
+  <h2>Aluminium (Al)</h2>
+  <canvas
+    id="almyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="al">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>JPY (¥)</th>
+        <th>Rate (¥)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
       </tr>
-  </tbody>
-</table>
-<h2>Nickel (Ni)</h2>
-<canvas id="nimyChart" style="width:100%;max-width:600px"></canvas>
-<table id="ni">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>JPY (¥)</th>
-      <th>Rate (¥)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$14,830.00</td>
-      <td>£11,563.35</td>
-      <td>1.2825</td>
-      <td>¥2,403,053</td>
-      <td>162.04</td>
-      <td>€13,815.91</td>
-      <td>1.0734</td>
-    </tr>
-    <tr>
-      <td>16/12/2026</td>
-      <td>$14,830.00</td>
-      <td>£11,620.44</td>
-      <td>1.2762</td>
-      <td>¥2,402,460</td>
-      <td>162.00</td>
-      <td>€13,850.75</td>
-      <td>1.0707</td>
-    </tr>
-    <tr>
-      <td>17/12/2026</td>
-      <td>$14,925.00</td>
-      <td>£11,688.46</td>
-      <td>1.2769</td>
-      <td>¥2,404,567</td>
-      <td>161.11</td>
-      <td>€13,923.87</td>
-      <td>1.0719</td>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$2,770.00</td>
+        <td>£2,159.84</td>
+        <td>1.2825</td>
+        <td>¥448,851</td>
+        <td>162.04</td>
+        <td>€2,580.59</td>
+        <td>1.0734</td>
       </tr>
-  </tbody>
-</table>
-<h2>Lead (Pb)</h2>
-<canvas id="pbmyChart" style="width:100%;max-width:600px"></canvas>
-<table id="pb">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>JPY (¥)</th>
-      <th>Rate (¥)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$1,835.00</td>
-      <td>£1,430.80</td>
-      <td>1.2825</td>
-      <td>¥297,343</td>
-      <td>162.04</td>
-      <td>€1,709.52</td>
-      <td>1.0734</td>
-    </tr>
-    <tr>
-      <td>16/12/2026</td>
-      <td>$1,862.50</td>
-      <td>£1,459.41</td>
-      <td>1.2762</td>
-      <td>¥301,725</td>
-      <td>162.00</td>
-      <td>€1,739.52</td>
-      <td>1.0707</td>
-    </tr>
-        <tr>
-      <td>17/12/2026</td>
-      <td>$1863.00</td>
-      <td>£1,459.00</td>
-      <td>1.2769</td>
-      <td>¥300,148</td>
-      <td>161.11</td>
-      <td>€1,738.04</td>
-      <td>1.0719</td>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$2,925.00</td>
+        <td>£2,291.96</td>
+        <td>1.2762</td>
+        <td>¥473,850</td>
+        <td>162.00</td>
+        <td>€2,731.86</td>
+        <td>1.0707</td>
       </tr>
-  </tbody>
-</table>
-<h2>Tin (Sn)</h2>
-<canvas id="snmyChart" style="width:100%;max-width:600px"></canvas>
-<table id="sn">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>JPY (¥)</th>
-      <th>Rate (¥)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$40,250.00</td>
-      <td>£31,384.02</td>
-      <td>1.2825</td>
-      <td>¥6,522,110</td>
-      <td>162.04</td>
-      <td>€37,497.67</td>
-      <td>1.0734</td>
-    </tr>
-    <tr>
-      <td>16/12/2026</td>
-      <td>$40,605.00</td>
-      <td>£31,817.11</td>
-      <td>1.2762</td>
-      <td>¥6,578,010</td>
-      <td>162.00</td>
-      <td>€37,923.79</td>
-      <td>1.0707</td>
-    </tr>
-    <tr>
-      <td>17/12/2026</td>
-      <td>$41290.00</td>
-      <td>£32,336.13</td>
-      <td>1.2769</td>
-      <td>¥6,652,232</td>
-      <td>161.11</td>
-      <td>€38,520.38</td>
-      <td>1.0719</td>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$2,872.50</td>
+        <td>£2,249.59</td>
+        <td>1.2769</td>
+        <td>¥462,805</td>
+        <td>161.11</td>
+        <td>€2,679.82</td>
+        <td>1.0719</td>
       </tr>
-  </tbody>
-</table>
-<h2>Cobalt (Co)</h2>
-<canvas id="comyChart" style="width:100%;max-width:600px"></canvas>
-<table id="co">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>JPY (¥)</th>
-      <th>Rate (¥)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$49,150.00</td>
-      <td>£38,323.59</td>
-      <td>1.2825</td>
-      <td>¥7,964,266</td>
-      <td>162.04</td>
-      <td>€45,789.08</td>
-      <td>1.0734</td>
-    </tr>
-    <tr>
-      <td>16/12/2026</td>
-      <td>$49,150.00</td>
-      <td>£38,512.77</td>
-      <td>1.2762</td>
-      <td>¥7,962,300</td>
-      <td>162.00</td>
-      <td>€45,904.55</td>
-      <td>1.0707</td>
-    </tr>
-        <tr>
-      <td>17/12/2026</td>
-      <td>$49,155.00</td>
-      <td>£38,495.58</td>
-      <td>1.2769</td>
-      <td>¥7,919,362</td>
-      <td>161.11</td>
-      <td>€45,857.82</td>
-      <td>1.0719</td>
+      <tr>
+        <td>18/12/2026</td>
+        <td>$2,925.00</td>
+        <td>£2,286.41</td>
+        <td>1.2793</td>
+        <td>¥472,388</td>
+        <td>161.50</td>
+        <td>€2,732.11</td>
+        <td>1.0706</td>
       </tr>
-  </tbody>
-</table>
-<h1>The London Bullion Market Association</h1>
-<a href="https://www.lbma.org.uk/prices-and-data/lbma-precious-metal-prices"
-  >LBMA Precious Metal Prices | LBMA</a
->
-<p>Prices correct as of 16/12/2026</p>
-<p>Prices are per troy ounce.</p>
-<p>1 troy ounce is given as 31.1034768g</p>
-<p>For tonne pricing, multiply by 32,150.746</p>
-<h2>Gold (Au)</h2>
-<canvas id="aumyChart" style="width:100%;max-width:600px"></canvas>
-<table id="au">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$3,701.40</td>
-      <td>£2,883.02</td>
-      <td>1.2838</td>
-      <td>€3,446.00</td>
-      <td>1.0741</td>
-    </tr>
-    <tr>
-      <td>16/12/2026</td>
-      <td>$3,634.00</td>
-      <td>£2,845.79</td>
-      <td>1.277</td>
-      <td>€3,395.25</td>
-      <td>1.0703</td>
-    </tr>
-    <tr>
-      <td>17/12/2026</td>
-      <td>$3,661.25</td>
-      <td>£2,877.38</td>
-      <td>1.2550</td>
-      <td>€3,423.63</td>
-      <td>1.0694</td>
-    </tr>
-  </tbody>
-</table>
-<h2>Silver (Ag)</h2>
-<canvas id="agmyChart" style="width:100%;max-width:600px"></canvas>
-<table id="ag">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$42.63</td>
-      <td>£33.26</td>
-      <td>1.2817</td>
-      <td>€39.73</td>
-      <td>1.073</td>
-    </tr>
-    <tr>
-      <td>16/12/2026</td>
-      <td>$42.10</td>
-      <td>£33.02</td>
-      <td>1.275</td>
-      <td>€39.33</td>
-      <td>1.0704</td>
-    </tr>
-        <tr>
-      <td>17/12/2026</td>
-      <td>$43.13</td>
-      <td>£33.88</td>
-      <td>1.2730</td>
-      <td>€40.31</td>
-      <td>1.07</td>
-    </tr>
-  </tbody>
-</table>
-<h2>Platinum (Pt)</h2>
-<canvas id="ptmyChart" style="width:100%;max-width:600px"></canvas>
-<table id="pt">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$1,302.60</td>
-      <td>£1,015.90</td>
-      <td>1.2822</td>
-      <td>€1,213.24</td>
-      <td>1.0737</td>
-    </tr>
-    <tr>
-      <td>16/12/2026</td>
-      <td>$1,291.80</td>
-      <td>£1,012.13</td>
-      <td>1.2763</td>
-      <td>€1,206.67</td>
-      <td>1.0705</td>
-    </tr>
-            <tr>
-      <td>17/12/2026</td>
-      <td>$1,324.20</td>
-      <td>£1,039.23</td>
-      <td>1.2742</td>
-      <td>€1,238.39</td>
-      <td>1.0693</td>
-    </tr>
-  </tbody>
-</table>
-<h2>Palladium (Pd)</h2>
-<canvas id="pdmyChart" style="width:100%;max-width:600px"></canvas>
-<table id="pd">
-  <thead>
-    <tr>
-      <th>Date</th>
-      <th>USD ($)</th>
-      <th>GBP (£)</th>
-      <th>Rate (£)</th>
-      <th>EUR (€)</th>
-      <th>Rate (€)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>15/12/2026</td>
-      <td>$895.90</td>
-      <td>£698.80</td>
-      <td>1.2821</td>
-      <td>€834.35</td>
-      <td>1.0738</td>
-    </tr>
-        <tr>
-      <td>16/12/2026</td>
-      <td>$881.35</td>
-      <td>£690.63</td>
-      <td>1.2762</td>
-      <td>€823.36</td>
-      <td>1.0704</td>
-    </tr>            <tr>
-      <td>17/12/2026</td>
-      <td>$921.60</td>
-      <td>£723.09</td>
-      <td>1.2745</td>
-      <td>€861.60</td>
-      <td>1.0696</td>
-    </tr>
-  </tbody>
-</table>
-            </div>
+    </tbody>
+  </table>
+  <h2>Copper (Cu)</h2>
+  <canvas
+    id="cumyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="cu">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>JPY (¥)</th>
+        <th>Rate (¥)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$11,510.50</td>
+        <td>£8,975.05</td>
+        <td>1.2825</td>
+        <td>¥1,865,161</td>
+        <td>162.04</td>
+        <td>€10,723.40</td>
+        <td>1.0734</td>
+      </tr>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$11,637.00</td>
+        <td>£9,118.48</td>
+        <td>1.2762</td>
+        <td>¥1,885,194</td>
+        <td>162.00</td>
+        <td>€10,868.59</td>
+        <td>1.0707</td>
+      </tr>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$11,892.50</td>
+        <td>£9,313.57</td>
+        <td>1.2769</td>
+        <td>¥1,916,001</td>
+        <td>161.11</td>
+        <td>€11,094.78</td>
+        <td>1.0719</td>
+      </tr>
+      <tr>
+        <td>18/12/2026</td>
+        <td>$11,866.00</td>
+        <td>£9,275.38</td>
+        <td>1.2793</td>
+        <td>¥1,916,359</td>
+        <td>161.50</td>
+        <td>€11,083.50</td>
+        <td>1.0706</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>Zinc (Zn)</h2>
+  <canvas
+    id="znmyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="zn">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>JPY (¥)</th>
+        <th>Rate (¥)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$3,401.00</td>
+        <td>£2,651.85</td>
+        <td>1.2825</td>
+        <td>¥551,098</td>
+        <td>162.04</td>
+        <td>€3,168.44</td>
+        <td>1.0734</td>
+      </tr>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$3431.00</td>
+        <td>£2,688.45</td>
+        <td>1.2762</td>
+        <td>¥555,822</td>
+        <td>162.00</td>
+        <td>€3,204.45</td>
+        <td>1.0707</td>
+      </tr>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$3545.00</td>
+        <td>£2,776.25</td>
+        <td>1.2769</td>
+        <td>¥571,135</td>
+        <td>161.11</td>
+        <td>€3,307.21</td>
+        <td>1.0719</td>
+      </tr>
+      <tr>
+        <td>18/12/2026</td>
+        <td>$3536.50</td>
+        <td>£2,764.40</td>
+        <td>1.2793</td>
+        <td>¥571,145</td>
+        <td>161.50</td>
+        <td>€3,303.29</td>
+        <td>1.0706</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>Nickel (Ni)</h2>
+  <canvas
+    id="nimyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="ni">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>JPY (¥)</th>
+        <th>Rate (¥)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$14,830.00</td>
+        <td>£11,563.35</td>
+        <td>1.2825</td>
+        <td>¥2,403,053</td>
+        <td>162.04</td>
+        <td>€13,815.91</td>
+        <td>1.0734</td>
+      </tr>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$14,830.00</td>
+        <td>£11,620.44</td>
+        <td>1.2762</td>
+        <td>¥2,402,460</td>
+        <td>162.00</td>
+        <td>€13,850.75</td>
+        <td>1.0707</td>
+      </tr>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$14,925.00</td>
+        <td>£11,688.46</td>
+        <td>1.2769</td>
+        <td>¥2,404,567</td>
+        <td>161.11</td>
+        <td>€13,923.87</td>
+        <td>1.0719</td>
+      </tr>
+      <tr>
+        <td>18/12/2026</td>
+        <td>$14,805.00</td>
+        <td>£11,572.74</td>
+        <td>1.2793</td>
+        <td>¥2,391,008</td>
+        <td>161.50</td>
+        <td>€13,828.69</td>
+        <td>1.0706</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>Lead (Pb)</h2>
+  <canvas
+    id="pbmyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="pb">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>JPY (¥)</th>
+        <th>Rate (¥)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$1,835.00</td>
+        <td>£1,430.80</td>
+        <td>1.2825</td>
+        <td>¥297,343</td>
+        <td>162.04</td>
+        <td>€1,709.52</td>
+        <td>1.0734</td>
+      </tr>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$1,862.50</td>
+        <td>£1,459.41</td>
+        <td>1.2762</td>
+        <td>¥301,725</td>
+        <td>162.00</td>
+        <td>€1,739.52</td>
+        <td>1.0707</td>
+      </tr>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$1863.00</td>
+        <td>£1,459.00</td>
+        <td>1.2769</td>
+        <td>¥300,148</td>
+        <td>161.11</td>
+        <td>€1,738.04</td>
+        <td>1.0719</td>
+      </tr>
+      <tr>
+        <td>18/12/2026</td>
+        <td>$1,847.00</td>
+        <td>£1,443.76</td>
+        <td>1.2793</td>
+        <td>¥298,291</td>
+        <td>161.50</td>
+        <td>€13,828.69</td>
+        <td>1.0706</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>Tin (Sn)</h2>
+  <canvas
+    id="snmyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="sn">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>JPY (¥)</th>
+        <th>Rate (¥)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$40,250.00</td>
+        <td>£31,384.02</td>
+        <td>1.2825</td>
+        <td>¥6,522,110</td>
+        <td>162.04</td>
+        <td>€37,497.67</td>
+        <td>1.0734</td>
+      </tr>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$40,605.00</td>
+        <td>£31,817.11</td>
+        <td>1.2762</td>
+        <td>¥6,578,010</td>
+        <td>162.00</td>
+        <td>€37,923.79</td>
+        <td>1.0707</td>
+      </tr>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$41,290.00</td>
+        <td>£32,336.13</td>
+        <td>1.2769</td>
+        <td>¥6,652,232</td>
+        <td>161.11</td>
+        <td>€38,520.38</td>
+        <td>1.0719</td>
+      </tr>
+      <tr>
+        <td>18/12/2026</td>
+        <td>$41,150.00</td>
+        <td>£32,166.03</td>
+        <td>1.2793</td>
+        <td>¥6,645,725</td>
+        <td>161.50</td>
+        <td>€38,436.39</td>
+        <td>1.0706</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>Cobalt (Co)</h2>
+  <canvas
+    id="comyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="co">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>JPY (¥)</th>
+        <th>Rate (¥)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$49,150.00</td>
+        <td>£38,323.59</td>
+        <td>1.2825</td>
+        <td>¥7,964,266</td>
+        <td>162.04</td>
+        <td>€45,789.08</td>
+        <td>1.0734</td>
+      </tr>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$49,150.00</td>
+        <td>£38,512.77</td>
+        <td>1.2762</td>
+        <td>¥7,962,300</td>
+        <td>162.00</td>
+        <td>€45,904.55</td>
+        <td>1.0707</td>
+      </tr>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$49,155.00</td>
+        <td>£38,495.58</td>
+        <td>1.2769</td>
+        <td>¥7,919,362</td>
+        <td>161.11</td>
+        <td>€45,857.82</td>
+        <td>1.0719</td>
+      </tr>
+      <tr>
+        <td>18/12/2026</td>
+        <td>$49,155.00</td>
+        <td>£38,423.36</td>
+        <td>1.2793</td>
+        <td>¥7,938,533</td>
+        <td>161.50</td>
+        <td>€45,913.51</td>
+        <td>1.0706</td>
+      </tr>
+    </tbody>
+  </table>
+  <h1>The London Bullion Market Association</h1>
+  <a href="https://www.lbma.org.uk/prices-and-data/lbma-precious-metal-prices"
+    >LBMA Precious Metal Prices | LBMA</a
+  >
+  <p>Prices correct as of 16/12/2026</p>
+  <p>Prices are per troy ounce.</p>
+  <p>1 troy ounce is given as 31.1034768g</p>
+  <p>For tonne pricing, multiply by 32,150.746</p>
+  <h2>Gold (Au)</h2>
+  <canvas
+    id="aumyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="au">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$3,701.40</td>
+        <td>£2,883.02</td>
+        <td>1.2838</td>
+        <td>€3,446.00</td>
+        <td>1.0741</td>
+      </tr>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$3,634.00</td>
+        <td>£2,845.79</td>
+        <td>1.277</td>
+        <td>€3,395.25</td>
+        <td>1.0703</td>
+      </tr>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$3,661.25</td>
+        <td>£2,877.38</td>
+        <td>1.2550</td>
+        <td>€3,423.63</td>
+        <td>1.0694</td>
+      </tr>
+      <tr>
+        <td>18/12/2026</td>
+        <td>$3,628.45</td>
+        <td>£2840.71</td>
+        <td>1.2773</td>
+        <td>€3398.77</td>
+        <td>1.0676</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>Silver (Ag)</h2>
+  <canvas
+    id="agmyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="ag">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$42.63</td>
+        <td>£33.26</td>
+        <td>1.2817</td>
+        <td>€39.73</td>
+        <td>1.073</td>
+      </tr>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$42.10</td>
+        <td>£33.02</td>
+        <td>1.275</td>
+        <td>€39.33</td>
+        <td>1.0704</td>
+      </tr>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$43.13</td>
+        <td>£33.88</td>
+        <td>1.2730</td>
+        <td>€40.31</td>
+        <td>1.07</td>
+        </tr>
+              <tr>
+        <td>18/12/2026</td>
+        <td>$42.53</td>
+        <td>£33.24</td>
+        <td>1.2795</td>
+        <td>€39.70</td>
+        <td>1.0713</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>Platinum (Pt)</h2>
+  <canvas
+    id="ptmyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="pt">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$1,302.60</td>
+        <td>£1,015.90</td>
+        <td>1.2822</td>
+        <td>€1,213.24</td>
+        <td>1.0737</td>
+      </tr>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$1,291.80</td>
+        <td>£1,012.13</td>
+        <td>1.2763</td>
+        <td>€1,206.67</td>
+        <td>1.0705</td>
+      </tr>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$1,324.20</td>
+        <td>£1,039.23</td>
+        <td>1.2742</td>
+        <td>€1,238.39</td>
+        <td>1.0693</td>
+      </tr>
+      <tr>
+        <td>18/12/2026</td>
+        <td>$1,311.85</td>
+        <td>£1,025.08</td>
+        <td>1.2798</td>
+        <td>€1,227.10</td>
+        <td>1.0691</td>
+      </tr>
+    </tbody>
+  </table>
+  <h2>Palladium (Pd)</h2>
+  <canvas
+    id="pdmyChart"
+    style="width: 600px; max-width: 600px; display: block; box-sizing: border-box; height: 312px;"
+    width="600"
+    height="312"
+  ></canvas>
+  <table id="pd">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>USD ($)</th>
+        <th>GBP (£)</th>
+        <th>Rate (£)</th>
+        <th>EUR (€)</th>
+        <th>Rate (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>15/12/2026</td>
+        <td>$895.90</td>
+        <td>£698.80</td>
+        <td>1.2821</td>
+        <td>€834.35</td>
+        <td>1.0738</td>
+      </tr>
+      <tr>
+        <td>16/12/2026</td>
+        <td>$881.35</td>
+        <td>£690.63</td>
+        <td>1.2762</td>
+        <td>€823.36</td>
+        <td>1.0704</td>
+      </tr>
+      <tr>
+        <td>17/12/2026</td>
+        <td>$921.60</td>
+        <td>£723.09</td>
+        <td>1.2745</td>
+        <td>€861.60</td>
+        <td>1.0696</td>
+      </tr>
+      <tr>
+        <td>18/12/2026</td>
+        <td>$904.20</td>
+        <td>£706.72</td>
+        <td>1.2794</td>
+        <td>€845.88</td>
+        <td>1.0689</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
             <div class="col-xs-0 col-sm-0 col-md-2 col-lg-3 col-xl-3"></div>
         </div>
         <div class="container">
     <div id="footer-nav"></div>
         </div>
-        <script>const xValues = ["15/12/2026", "16/12/2026","17/12/2026","18/12/2026","21/12/2026","22/12/2026","23/12/2026","24/12/2026"];
+        <script>const xValues = ["15/12/2026", "16/12/2026","17/12/2026","18/12/2026","21/12/2026","22/12/2026","23/12/2026","24/12/2026","29/12/2026","30/12/2026","31/12/2026","4/1/2027"];
 
 const alctx = document.getElementById("almyChart");
 const cuctx = document.getElementById("cumyChart");
@@ -615,7 +769,7 @@ new Chart(alctx, {
     labels: xValues,
     datasets: [
       {
-        data: [2770, 2925,2872.50],
+        data: [2770, 2925,2872.50,2925],
         borderColor: "#A9ACB6",
         pointRadius: 2,
         tension: 0.4,
@@ -634,7 +788,7 @@ new Chart(cuctx, {
     labels: xValues,
     datasets: [
       {
-        data: [11510.50, 11637.00,11892.50],
+        data: [11510.50, 11637.00,11892.50,11866],
         borderColor: "#B87333",
         pointRadius: 2,
         tension: 0.4,
@@ -653,7 +807,7 @@ new Chart(znctx, {
     labels: xValues,
     datasets: [
       {
-        data: [3401,3431,3545],
+        data: [3401,3431,3545,3536.50],
         borderColor: "#BAC4C8",
         pointRadius: 2,
         tension: 0.4,
@@ -672,7 +826,7 @@ new Chart(nictx, {
     labels: xValues,
     datasets: [
       {
-        data: [14830,14830,14925],
+        data: [14830,14830,14925,14805],
         borderColor: "#727472",
         pointRadius: 2,
         tension: 0.4,
@@ -691,7 +845,7 @@ new Chart(pbctx, {
     labels: xValues,
     datasets: [
       {
-        data: [1835, 1862.50,1863],
+        data: [1835, 1862.50,1863,1847],
         borderColor: "#969183",
         pointRadius: 2,
         tension: 0.4,
@@ -710,7 +864,7 @@ new Chart(snctx, {
     labels: xValues,
     datasets: [
       {
-        data: [40250,40605,41290],
+        data: [40250,40605,41290,41150],
         borderColor: "#969183",
         pointRadius: 2,
         tension: 0.4,
@@ -729,7 +883,7 @@ new Chart(coctx, {
     labels: xValues,
     datasets: [
       {
-        data: [49150,49150,49155],
+        data: [49150,49150,49155,49155],
         borderColor: "#0047ab",
         pointRadius: 2,
         tension: 0.4,
@@ -748,7 +902,7 @@ new Chart(auctx, {
     labels: xValues,
     datasets: [
       {
-        data: [3701.4, 3634,3661.25],
+        data: [3701.4, 3634,3661.25,3628.45],
         borderColor: "#FFD700",
         pointRadius: 2,
         tension: 0.4,
@@ -767,7 +921,7 @@ new Chart(agctx, {
     labels: xValues,
     datasets: [
       {
-        data: [42.63, 42.10,43.13],
+        data: [42.63, 42.10,43.13,42.53],
         borderColor: "#C0C0C0",
         pointRadius: 2,
         tension: 0.4,
@@ -786,7 +940,7 @@ new Chart(ptctx, {
     labels: xValues,
     datasets: [
       {
-        data: [1302.60, 1291.80,1324.20	],
+        data: [1302.60, 1291.80,1324.20,1311.85	],
         borderColor: "#E5E4E2",
         pointRadius: 2,
         tension: 0.4,
@@ -805,7 +959,7 @@ new Chart(pdctx, {
     labels: xValues,
     datasets: [
       {
-        data: [895.90,881.35,921.60],
+        data: [895.90,881.35,921.60,904.2],
         borderColor: "#B1B1B1",
         pointRadius: 2,
         tension: 0.4,
